@@ -1,0 +1,13 @@
+:root {
+  font: 18px/1.55 system-ui, sans-serif;
+  color: #182a3a;
+  background: #eef3f6;
+}
+body { margin: 0; }
+main {
+  max-width: 42rem;
+  margin: 12vh auto;
+  padding: 2rem;
+  background: white;
+  border-top: 4px solid #24766c;
+}
